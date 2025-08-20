@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python for Networking - USA Hunter</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-dragon me-2"></i>USA Hunter
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="networking.html">Networking Fundamentals</a></li>
+                            <li><a class="dropdown-item active" href="python-networking.html">Python for Networking</a></li>
+                            <li><a class="dropdown-item" href="kali-tools.html">Kali Linux Tools</a></li>
+                            <li><a class="dropdown-item" href="penetration-testing.html">Penetration Testing</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Course Hero Section -->
+    <section class="course-hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center" style="min-height: 60vh; padding-top: 100px;">
+                <div class="col-lg-8">
+                    <div class="course-hero-content">
+                        <div class="course-badge">
+                            <i class="fab fa-python me-2"></i>Intermediate Level
+                        </div>
+                        <h1 class="course-title">Python for Networking</h1>
+                        <p class="course-description">
+                            Master Python programming for network automation, security testing, and building custom cybersecurity tools. 
+                            Learn to automate network tasks and create powerful security scripts.
+                        </p>
+                        <div class="course-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-clock"></i>
+                                <span>35 Hours</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-video"></i>
+                                <span>28 Lessons</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Certificate</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-users"></i>
+                                <span>890+ Students</span>
+                            </div>
+                        </div>
+                        <div class="course-buttons">
+                            <a href="#curriculum" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-play me-2"></i>Start Learning
+                            </a>
+                            <a href="#overview" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-info-circle me-2"></i>Course Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Overview -->
+    <section id="overview" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="course-content">
+                        <h2 class="section-title">Course Overview</h2>
+                        <p class="lead">
+                            This comprehensive Python networking course bridges the gap between programming and cybersecurity. 
+                            You'll learn to leverage Python's power for network automation, security testing, and building custom tools.
+                        </p>
+                        
+                        <h3>What You'll Learn</h3>
+                        <div class="learning-objectives">
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Python fundamentals for networking applications</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Socket programming and network communication</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Network scanning and reconnaissance scripts</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Packet manipulation with Scapy</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Web scraping and API interactions</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Building custom security tools</span>
+                            </div>
+                        </div>
+
+                        <h3>Prerequisites</h3>
+                        <p>
+                            Basic programming knowledge is helpful but not required. We'll cover Python fundamentals before diving into networking concepts.
+                        </p>
+
+                        <h3>Course Projects</h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="project-item">
+                                    <i class="fas fa-search text-primary"></i>
+                                    <div>
+                                        <h5>Network Scanner</h5>
+                                        <p>Build a custom port scanner using Python sockets</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="project-item">
+                                    <i class="fas fa-robot text-primary"></i>
+                                    <div>
+                                        <h5>Automation Bot</h5>
+                                        <p>Create network automation scripts for routine tasks</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="course-sidebar">
+                        <div class="code-preview">
+                            <h5><i class="fab fa-python me-2"></i>Python Code Preview</h5>
+                            <pre><code class="python">
+import socket
+import threading
+
+def scan_port(host, port):
+    try:
+        sock = socket.socket(socket.AF_INET, 
+                           socket.SOCK_STREAM)
+        sock.settimeout(1)
+        result = sock.connect_ex((host, port))
+        if result == 0:
+            print(f"Port {port}: Open")
+        sock.close()
+    except:
+        pass
+
+# Network scanner example
+host = "192.168.1.1"
+for port in range(1, 1001):
+    thread = threading.Thread(
+        target=scan_port, 
+        args=(host, port)
+    )
+    thread.start()
+                            </code></pre>
+                        </div>
+                        
+                        <div class="instructor-card">
+                            <div class="instructor-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Instructor">
+                            </div>
+                            <div class="instructor-info">
+                                <h4>Abid Mehmood</h4>
+                                <p>Python Developer & Security Expert</p>
+                                <div class="instructor-contact">
+                                    <a href="mailto:abidbusiness@gmail.com"><i class="fas fa-envelope"></i></a>
+                                    <a href="tel:+923029382306"><i class="fas fa-phone"></i></a>
+                                    <a href="https://wa.me/923029382306"><i class="fab fa-whatsapp"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Curriculum -->
+    <section id="curriculum" class="section-padding bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="section-title text-white text-center mb-5">Course Curriculum</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="curriculum-accordion">
+                        <!-- Module 1 -->
+                        <div class="curriculum-module">
+                            <div class="module-header" data-bs-toggle="collapse" data-bs-target="#module1">
+                                <div class="module-info">
+                                    <h4><i class="fab fa-python me-2"></i>Module 1: Python Fundamentals</h4>
+                                    <span class="module-duration">6 lessons • 3 hours</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="collapse" id="module1">
+                                <div class="module-content">
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Python Basics for Networking</span>
+                                        <span class="lesson-duration">25 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Data Types and Control Structures</span>
+                                        <span class="lesson-duration">30 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Functions and Modules</span>
+                                        <span class="lesson-duration">20 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-laptop-code text-success"></i>
+                                        <span>Hands-on: First Python Script</span>
+                                        <span class="lesson-duration">45 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Module 2 -->
+                        <div class="curriculum-module">
+                            <div class="module-header" data-bs-toggle="collapse" data-bs-target="#module2">
+                                <div class="module-info">
+                                    <h4><i class="fas fa-network-wired me-2"></i>Module 2: Socket Programming</h4>
+                                    <span class="module-duration">8 lessons • 4 hours</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="collapse" id="module2">
+                                <div class="module-content">
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Introduction to Sockets</span>
+                                        <span class="lesson-duration">25 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>TCP vs UDP Programming</span>
+                                        <span class="lesson-duration">30 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-laptop-code text-success"></i>
+                                        <span>Building a Simple Chat Server</span>
+                                        <span class="lesson-duration">60 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-laptop-code text-success"></i>
+                                        <span>Project: Network Port Scanner</span>
+                                        <span class="lesson-duration">90 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Module 3 -->
+                        <div class="curriculum-module">
+                            <div class="module-header" data-bs-toggle="collapse" data-bs-target="#module3">
+                                <div class="module-info">
+                                    <h4><i class="fas fa-code me-2"></i>Module 3: Advanced Networking Libraries</h4>
+                                    <span class="module-duration">10 lessons • 5 hours</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="collapse" id="module3">
+                                <div class="module-content">
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Scapy for Packet Manipulation</span>
+                                        <span class="lesson-duration">40 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Requests Library for HTTP</span>
+                                        <span class="lesson-duration">30 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-laptop-code text-success"></i>
+                                        <span>Building a Web Vulnerability Scanner</span>
+                                        <span class="lesson-duration">120 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Python Libraries -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="section-title">Python Libraries You'll Master</h2>
+                    <p class="section-subtitle">Essential Python packages for network programming</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="library-card">
+                        <div class="library-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h5>Socket</h5>
+                        <p>Low-level network programming and communication</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="library-card">
+                        <div class="library-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h5>Scapy</h5>
+                        <p>Packet manipulation and network discovery</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="library-card">
+                        <div class="library-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h5>Requests</h5>
+                        <p>HTTP library for web interactions and APIs</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="library-card">
+                        <div class="library-icon">
+                            <i class="fas fa-spider"></i>
+                        </div>
+                        <h5>BeautifulSoup</h5>
+                        <p>Web scraping and HTML parsing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5><i class="fas fa-dragon me-2"></i>USA Hunter</h5>
+                        <p>Professional ethical hacking education platform dedicated to building cybersecurity expertise.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5>Contact Info</h5>
+                        <div class="contact-item">
+                            <i class="fas fa-user"></i>
+                            <span>Abid Mehmood</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>abidbusiness@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+92 302 9382306</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 302 9382306</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5>Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="courses.html">All Courses</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <p>&copy; 2024 USA Hunter. All rights reserved. | Designed by Abid Mehmood</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

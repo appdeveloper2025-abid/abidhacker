@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penetration Testing - USA Hunter</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-dragon me-2"></i>USA Hunter
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="networking.html">Networking Fundamentals</a></li>
+                            <li><a class="dropdown-item" href="python-networking.html">Python for Networking</a></li>
+                            <li><a class="dropdown-item" href="kali-tools.html">Kali Linux Tools</a></li>
+                            <li><a class="dropdown-item active" href="penetration-testing.html">Penetration Testing</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Course Hero Section -->
+    <section class="course-hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center" style="min-height: 60vh; padding-top: 100px;">
+                <div class="col-lg-8">
+                    <div class="course-hero-content">
+                        <div class="course-badge">
+                            <i class="fas fa-shield-alt me-2"></i>Expert Level
+                        </div>
+                        <h1 class="course-title">Advanced Penetration Testing</h1>
+                        <p class="course-description">
+                            Master the complete penetration testing methodology from reconnaissance to reporting. 
+                            Learn to think like an attacker and defend like a professional cybersecurity expert.
+                        </p>
+                        <div class="course-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-clock"></i>
+                                <span>60 Hours</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-video"></i>
+                                <span>42 Lessons</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Certificate</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-users"></i>
+                                <span>1,850+ Students</span>
+                            </div>
+                        </div>
+                        <div class="course-buttons">
+                            <a href="#curriculum" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-play me-2"></i>Start Learning
+                            </a>
+                            <a href="#overview" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-info-circle me-2"></i>Course Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Overview -->
+    <section id="overview" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="course-content">
+                        <h2 class="section-title">Course Overview</h2>
+                        <p class="lead">
+                            This advanced course covers the complete penetration testing lifecycle using industry-standard methodologies. 
+                            You'll learn to conduct professional security assessments and deliver comprehensive reports.
+                        </p>
+                        
+                        <h3>Penetration Testing Phases</h3>
+                        <div class="pentest-phases">
+                            <div class="phase-item">
+                                <div class="phase-number">1</div>
+                                <div class="phase-content">
+                                    <h5>Planning & Reconnaissance</h5>
+                                    <p>Define scope, gather intelligence, and map attack surface</p>
+                                </div>
+                            </div>
+                            <div class="phase-item">
+                                <div class="phase-number">2</div>
+                                <div class="phase-content">
+                                    <h5>Scanning & Enumeration</h5>
+                                    <p>Identify live systems, open ports, and running services</p>
+                                </div>
+                            </div>
+                            <div class="phase-item">
+                                <div class="phase-number">3</div>
+                                <div class="phase-content">
+                                    <h5>Vulnerability Assessment</h5>
+                                    <p>Discover and analyze security weaknesses</p>
+                                </div>
+                            </div>
+                            <div class="phase-item">
+                                <div class="phase-number">4</div>
+                                <div class="phase-content">
+                                    <h5>Exploitation</h5>
+                                    <p>Gain unauthorized access and demonstrate impact</p>
+                                </div>
+                            </div>
+                            <div class="phase-item">
+                                <div class="phase-number">5</div>
+                                <div class="phase-content">
+                                    <h5>Post-Exploitation</h5>
+                                    <p>Maintain access and escalate privileges</p>
+                                </div>
+                            </div>
+                            <div class="phase-item">
+                                <div class="phase-number">6</div>
+                                <div class="phase-content">
+                                    <h5>Reporting</h5>
+                                    <p>Document findings and provide remediation guidance</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h3>What You'll Learn</h3>
+                        <div class="learning-objectives">
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>OWASP Testing Guide methodology</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Advanced exploitation techniques</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Web application security testing</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Network infrastructure assessment</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Professional reporting standards</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Legal and ethical considerations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="course-sidebar">
+                        <div class="methodology-card">
+                            <h5><i class="fas fa-clipboard-list me-2"></i>Methodologies Covered</h5>
+                            <ul class="methodology-list">
+                                <li><i class="fas fa-check text-primary"></i> OWASP Testing Guide</li>
+                                <li><i class="fas fa-check text-primary"></i> NIST SP 800-115</li>
+                                <li><i class="fas fa-check text-primary"></i> PTES Framework</li>
+                                <li><i class="fas fa-check text-primary"></i> OSSTMM</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="certification-card">
+                            <h5><i class="fas fa-award me-2"></i>Certification Prep</h5>
+                            <p>This course prepares you for:</p>
+                            <ul class="cert-list">
+                                <li>CEH (Certified Ethical Hacker)</li>
+                                <li>OSCP (Offensive Security)</li>
+                                <li>GPEN (GIAC Penetration Tester)</li>
+                                <li>CompTIA PenTest+</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="instructor-card">
+                            <div class="instructor-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Instructor">
+                            </div>
+                            <div class="instructor-info">
+                                <h4>Abid Mehmood</h4>
+                                <p>Senior Penetration Tester</p>
+                                <div class="instructor-contact">
+                                    <a href="mailto:abidbusiness@gmail.com"><i class="fas fa-envelope"></i></a>
+                                    <a href="tel:+923029382306"><i class="fas fa-phone"></i></a>
+                                    <a href="https://wa.me/923029382306"><i class="fab fa-whatsapp"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Environments -->
+    <section class="section-padding bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="section-title text-white">Target Environments</h2>
+                    <p class="section-subtitle text-light">Practice on realistic vulnerable systems</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="target-card">
+                        <div class="target-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Web Applications</h4>
+                        <p>DVWA, WebGoat, and custom vulnerable web apps</p>
+                        <ul class="target-features">
+                            <li>SQL Injection</li>
+                            <li>XSS Vulnerabilities</li>
+                            <li>Authentication Bypass</li>
+                            <li>File Upload Flaws</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="target-card">
+                        <div class="target-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4>Network Infrastructure</h4>
+                        <p>Metasploitable, VulnHub VMs, and network labs</p>
+                        <ul class="target-features">
+                            <li>Service Exploitation</li>
+                            <li>Privilege Escalation</li>
+                            <li>Lateral Movement</li>
+                            <li>Active Directory</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="target-card">
+                        <div class="target-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Mobile Applications</h4>
+                        <p>Android and iOS security testing environments</p>
+                        <ul class="target-features">
+                            <li>Static Analysis</li>
+                            <li>Dynamic Testing</li>
+                            <li>Runtime Manipulation</li>
+                            <li>API Security</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Curriculum -->
+    <section id="curriculum" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="section-title text-center mb-5">Course Curriculum</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="curriculum-accordion">
+                        <!-- Module 1 -->
+                        <div class="curriculum-module">
+                            <div class="module-header" data-bs-toggle="collapse" data-bs-target="#module1">
+                                <div class="module-info">
+                                    <h4><i class="fas fa-map me-2"></i>Module 1: Planning & Methodology</h4>
+                                    <span class="module-duration">10 lessons • 5 hours</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="collapse" id="module1">
+                                <div class="module-content">
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Penetration Testing Methodologies</span>
+                                        <span class="lesson-duration">35 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Legal and Ethical Framework</span>
+                                        <span class="lesson-duration">40 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-file-alt text-warning"></i>
+                                        <span>Creating Test Plans</span>
+                                        <span class="lesson-duration">30 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Module 2 -->
+                        <div class="curriculum-module">
+                            <div class="module-header" data-bs-toggle="collapse" data-bs-target="#module2">
+                                <div class="module-info">
+                                    <h4><i class="fas fa-search me-2"></i>Module 2: Advanced Reconnaissance</h4>
+                                    <span class="module-duration">12 lessons • 6 hours</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="collapse" id="module2">
+                                <div class="module-content">
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>OSINT Techniques</span>
+                                        <span class="lesson-duration">45 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Social Engineering Reconnaissance</span>
+                                        <span class="lesson-duration">40 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-laptop-code text-success"></i>
+                                        <span>Lab: Target Profiling</span>
+                                        <span class="lesson-duration">90 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Module 3 -->
+                        <div class="curriculum-module">
+                            <div class="module-header" data-bs-toggle="collapse" data-bs-target="#module3">
+                                <div class="module-info">
+                                    <h4><i class="fas fa-crosshairs me-2"></i>Module 3: Exploitation Mastery</h4>
+                                    <span class="module-duration">20 lessons • 10 hours</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="collapse" id="module3">
+                                <div class="module-content">
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Web Application Exploitation</span>
+                                        <span class="lesson-duration">60 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Buffer Overflow Techniques</span>
+                                        <span class="lesson-duration">75 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-laptop-code text-success"></i>
+                                        <span>Capstone: Full Pentest Project</span>
+                                        <span class="lesson-duration">240 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5><i class="fas fa-dragon me-2"></i>USA Hunter</h5>
+                        <p>Professional ethical hacking education platform dedicated to building cybersecurity expertise.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5>Contact Info</h5>
+                        <div class="contact-item">
+                            <i class="fas fa-user"></i>
+                            <span>Abid Mehmood</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>abidbusiness@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+92 302 9382306</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 302 9382306</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5>Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="courses.html">All Courses</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <p>&copy; 2024 USA Hunter. All rights reserved. | Designed by Abid Mehmood</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Networking Tutorial - USA Hunter</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Prism.js for syntax highlighting -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-dragon me-2"></i>USA Hunter
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown">
+                            Tutorials
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="networking-tutorial.html">Networking Tutorial</a></li>
+                            <li><a class="dropdown-item" href="python-tutorial.html">Python Tutorial</a></li>
+                            <li><a class="dropdown-item" href="kali-tutorial.html">Kali Linux Tutorial</a></li>
+                            <li><a class="dropdown-item" href="pentest-tutorial.html">Penetration Testing Tutorial</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Tutorial Layout -->
+    <div class="tutorial-layout">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Sidebar -->
+                <div class="col-lg-3 tutorial-sidebar">
+                    <div class="sidebar-content">
+                        <h5><i class="fas fa-network-wired me-2"></i>Networking Tutorial</h5>
+                        <ul class="tutorial-nav">
+                            <li><a href="#introduction" class="active">Introduction</a></li>
+                            <li><a href="#osi-model">OSI Model</a></li>
+                            <li><a href="#tcp-ip">TCP/IP Protocol</a></li>
+                            <li><a href="#ip-addressing">IP Addressing</a></li>
+                            <li><a href="#subnetting">Subnetting</a></li>
+                            <li><a href="#routing">Routing Basics</a></li>
+                            <li><a href="#switching">Switching</a></li>
+                            <li><a href="#dns">DNS Protocol</a></li>
+                            <li><a href="#dhcp">DHCP Protocol</a></li>
+                            <li><a href="#http-https">HTTP/HTTPS</a></li>
+                            <li><a href="#ports">Common Ports</a></li>
+                            <li><a href="#wireshark">Wireshark Analysis</a></li>
+                            <li><a href="#nmap">Network Scanning</a></li>
+                            <li><a href="#exercises">Practice Exercises</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="col-lg-9 tutorial-content">
+                    <div class="content-wrapper">
+                        <!-- Introduction Section -->
+                        <section id="introduction" class="tutorial-section">
+                            <h1>Networking Fundamentals for Ethical Hacking</h1>
+                            <p class="lead">Learn the essential networking concepts every ethical hacker needs to understand. This comprehensive tutorial covers everything from basic protocols to advanced network analysis techniques.</p>
+                            
+                            <div class="info-box">
+                                <h4><i class="fas fa-info-circle text-primary"></i> What You'll Learn</h4>
+                                <ul>
+                                    <li>OSI and TCP/IP model fundamentals</li>
+                                    <li>IP addressing and subnetting techniques</li>
+                                    <li>Network protocols (HTTP, DNS, DHCP)</li>
+                                    <li>Network scanning and analysis tools</li>
+                                    <li>Practical command-line examples</li>
+                                </ul>
+                            </div>
+
+                            <h2>What is Computer Networking?</h2>
+                            <p>Computer networking is the practice of connecting computers and other devices to share resources, data, and applications. In ethical hacking, understanding networking is crucial because:</p>
+                            
+                            <ul>
+                                <li><strong>Target Identification:</strong> Networks help identify potential targets</li>
+                                <li><strong>Attack Vectors:</strong> Network protocols can be exploited</li>
+                                <li><strong>Data Interception:</strong> Understanding traffic flow enables packet analysis</li>
+                                <li><strong>Lateral Movement:</strong> Networks allow movement between systems</li>
+                            </ul>
+
+                            <div class="example-box">
+                                <h4><i class="fas fa-terminal text-success"></i> Try This Command</h4>
+                                <p>Open your command prompt and try this basic network command:</p>
+                                <pre><code class="language-bash">ping google.com</code></pre>
+                                <p><strong>What it does:</strong> Tests connectivity to Google's servers and shows response times.</p>
+                            </div>
+                        </section>
+
+                        <!-- OSI Model Section -->
+                        <section id="osi-model" class="tutorial-section">
+                            <h2>The OSI Model</h2>
+                            <p>The Open Systems Interconnection (OSI) model is a conceptual framework that describes how network protocols interact. It has 7 layers:</p>
+
+                            <div class="osi-layers">
+                                <div class="layer-card">
+                                    <div class="layer-number">7</div>
+                                    <div class="layer-content">
+                                        <h5>Application Layer</h5>
+                                        <p>User interface (HTTP, FTP, SMTP)</p>
+                                        <small>Examples: Web browsers, email clients</small>
+                                    </div>
+                                </div>
+                                <div class="layer-card">
+                                    <div class="layer-number">6</div>
+                                    <div class="layer-content">
+                                        <h5>Presentation Layer</h5>
+                                        <p>Data formatting, encryption (SSL/TLS)</p>
+                                        <small>Examples: JPEG, GIF, encryption</small>
+                                    </div>
+                                </div>
+                                <div class="layer-card">
+                                    <div class="layer-number">5</div>
+                                    <div class="layer-content">
+                                        <h5>Session Layer</h5>
+                                        <p>Session management (NetBIOS, RPC)</p>
+                                        <small>Examples: Login sessions, database connections</small>
+                                    </div>
+                                </div>
+                                <div class="layer-card">
+                                    <div class="layer-number">4</div>
+                                    <div class="layer-content">
+                                        <h5>Transport Layer</h5>
+                                        <p>Reliable data transfer (TCP, UDP)</p>
+                                        <small>Examples: Port numbers, error correction</small>
+                                    </div>
+                                </div>
+                                <div class="layer-card">
+                                    <div class="layer-number">3</div>
+                                    <div class="layer-content">
+                                        <h5>Network Layer</h5>
+                                        <p>Routing and addressing (IP)</p>
+                                        <small>Examples: IP addresses, routers</small>
+                                    </div>
+                                </div>
+                                <div class="layer-card">
+                                    <div class="layer-number">2</div>
+                                    <div class="layer-content">
+                                        <h5>Data Link Layer</h5>
+                                        <p>Frame formatting (Ethernet, WiFi)</p>
+                                        <small>Examples: MAC addresses, switches</small>
+                                    </div>
+                                </div>
+                                <div class="layer-card">
+                                    <div class="layer-number">1</div>
+                                    <div class="layer-content">
+                                        <h5>Physical Layer</h5>
+                                        <p>Physical transmission (cables, radio)</p>
+                                        <small>Examples: Ethernet cables, WiFi signals</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tip-box">
+                                <h4><i class="fas fa-lightbulb text-warning"></i> Memory Tip</h4>
+                                <p>Remember the OSI layers with: <strong>"Please Do Not Throw Sausage Pizza Away"</strong></p>
+                                <p>Physical → Data Link → Network → Transport → Session → Presentation → Application</p>
+                            </div>
+                        </section>
+
+                        <!-- TCP/IP Section -->
+                        <section id="tcp-ip" class="tutorial-section">
+                            <h2>TCP/IP Protocol Suite</h2>
+                            <p>TCP/IP is the foundation of internet communication. It consists of two main protocols:</p>
+
+                            <h3>TCP (Transmission Control Protocol)</h3>
+                            <ul>
+                                <li><strong>Reliable:</strong> Guarantees data delivery</li>
+                                <li><strong>Connection-oriented:</strong> Establishes connection before sending data</li>
+                                <li><strong>Error checking:</strong> Detects and corrects errors</li>
+                                <li><strong>Flow control:</strong> Manages data transmission rate</li>
+                            </ul>
+
+                            <h3>IP (Internet Protocol)</h3>
+                            <ul>
+                                <li><strong>Addressing:</strong> Provides unique addresses for devices</li>
+                                <li><strong>Routing:</strong> Determines path for data packets</li>
+                                <li><strong>Fragmentation:</strong> Breaks large packets into smaller ones</li>
+                            </ul>
+
+                            <div class="code-example">
+                                <h4><i class="fas fa-code text-info"></i> TCP Three-Way Handshake</h4>
+                                <pre><code class="language-bash"># Step 1: Client sends SYN
+Client → Server: SYN (Synchronize)
+
+# Step 2: Server responds with SYN-ACK  
+Server → Client: SYN-ACK (Synchronize-Acknowledge)
+
+# Step 3: Client sends ACK
+Client → Server: ACK (Acknowledge)
+
+# Connection established!</code></pre>
+                            </div>
+
+                            <div class="example-box">
+                                <h4><i class="fas fa-terminal text-success"></i> View TCP Connections</h4>
+                                <p>See active TCP connections on your system:</p>
+                                <pre><code class="language-bash"># Windows
+netstat -an | findstr :80
+
+# Linux/Mac
+netstat -an | grep :80</code></pre>
+                                <p><strong>What it shows:</strong> All connections on port 80 (HTTP)</p>
+                            </div>
+                        </section>
+
+                        <!-- IP Addressing Section -->
+                        <section id="ip-addressing" class="tutorial-section">
+                            <h2>IP Addressing</h2>
+                            <p>IP addresses are unique identifiers for devices on a network. There are two main versions:</p>
+
+                            <h3>IPv4 Addresses</h3>
+                            <p>32-bit addresses written in dotted decimal notation (e.g., 192.168.1.1)</p>
+                            
+                            <div class="address-classes">
+                                <h4>IP Address Classes</h4>
+                                <table class="table table-dark">
+                                    <thead>
+                                        <tr>
+                                            <th>Class</th>
+                                            <th>Range</th>
+                                            <th>Default Subnet Mask</th>
+                                            <th>Use</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>A</td>
+                                            <td>1.0.0.0 - 126.255.255.255</td>
+                                            <td>255.0.0.0 (/8)</td>
+                                            <td>Large networks</td>
+                                        </tr>
+                                        <tr>
+                                            <td>B</td>
+                                            <td>128.0.0.0 - 191.255.255.255</td>
+                                            <td>255.255.0.0 (/16)</td>
+                                            <td>Medium networks</td>
+                                        </tr>
+                                        <tr>
+                                            <td>C</td>
+                                            <td>192.0.0.0 - 223.255.255.255</td>
+                                            <td>255.255.255.0 (/24)</td>
+                                            <td>Small networks</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <h3>Private IP Ranges</h3>
+                            <p>These addresses are reserved for internal networks:</p>
+                            <ul>
+                                <li><strong>Class A:</strong> 10.0.0.0 - 10.255.255.255</li>
+                                <li><strong>Class B:</strong> 172.16.0.0 - 172.31.255.255</li>
+                                <li><strong>Class C:</strong> 192.168.0.0 - 192.168.255.255</li>
+                            </ul>
+
+                            <div class="example-box">
+                                <h4><i class="fas fa-terminal text-success"></i> Find Your IP Address</h4>
+                                <pre><code class="language-bash"># Windows
+ipconfig
+
+# Linux/Mac
+ifconfig
+# or
+ip addr show</code></pre>
+                            </div>
+                        </section>
+
+                        <!-- Subnetting Section -->
+                        <section id="subnetting" class="tutorial-section">
+                            <h2>Subnetting</h2>
+                            <p>Subnetting divides a large network into smaller, manageable subnetworks. This improves security and network performance.</p>
+
+                            <h3>Subnet Mask</h3>
+                            <p>A subnet mask determines which part of an IP address is the network portion and which part is the host portion.</p>
+
+                            <div class="subnet-example">
+                                <h4>Example: 192.168.1.0/24</h4>
+                                <ul>
+                                    <li><strong>Network:</strong> 192.168.1.0</li>
+                                    <li><strong>Subnet Mask:</strong> 255.255.255.0</li>
+                                    <li><strong>CIDR Notation:</strong> /24 (24 network bits)</li>
+                                    <li><strong>Host Range:</strong> 192.168.1.1 - 192.168.1.254</li>
+                                    <li><strong>Broadcast:</strong> 192.168.1.255</li>
+                                    <li><strong>Total Hosts:</strong> 254 usable addresses</li>
+                                </ul>
+                            </div>
+
+                            <div class="calculation-box">
+                                <h4><i class="fas fa-calculator text-info"></i> Subnetting Formula</h4>
+                                <pre><code class="language-bash"># Number of subnets = 2^(borrowed bits)
+# Number of hosts per subnet = 2^(host bits) - 2
+
+# Example: /26 subnet (255.255.255.192)
+# Host bits = 32 - 26 = 6
+# Hosts per subnet = 2^6 - 2 = 62 usable addresses</code></pre>
+                            </div>
+                        </section>
+
+                        <!-- Common Ports Section -->
+                        <section id="ports" class="tutorial-section">
+                            <h2>Common Network Ports</h2>
+                            <p>Ports are logical endpoints for network communication. Here are the most important ports for ethical hackers:</p>
+
+                            <div class="ports-table">
+                                <table class="table table-dark">
+                                    <thead>
+                                        <tr>
+                                            <th>Port</th>
+                                            <th>Protocol</th>
+                                            <th>Service</th>
+                                            <th>Security Notes</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>21</td>
+                                            <td>TCP</td>
+                                            <td>FTP</td>
+                                            <td>Often misconfigured, anonymous access</td>
+                                        </tr>
+                                        <tr>
+                                            <td>22</td>
+                                            <td>TCP</td>
+                                            <td>SSH</td>
+                                            <td>Secure remote access, brute force target</td>
+                                        </tr>
+                                        <tr>
+                                            <td>23</td>
+                                            <td>TCP</td>
+                                            <td>Telnet</td>
+                                            <td>Unencrypted, avoid in production</td>
+                                        </tr>
+                                        <tr>
+                                            <td>25</td>
+                                            <td>TCP</td>
+                                            <td>SMTP</td>
+                                            <td>Email relay, spam and phishing</td>
+                                        </tr>
+                                        <tr>
+                                            <td>53</td>
+                                            <td>TCP/UDP</td>
+                                            <td>DNS</td>
+                                            <td>DNS poisoning, zone transfers</td>
+                                        </tr>
+                                        <tr>
+                                            <td>80</td>
+                                            <td>TCP</td>
+                                            <td>HTTP</td>
+                                            <td>Web traffic, many attack vectors</td>
+                                        </tr>
+                                        <tr>
+                                            <td>443</td>
+                                            <td>TCP</td>
+                                            <td>HTTPS</td>
+                                            <td>Encrypted web traffic</td>
+                                        </tr>
+                                        <tr>
+                                            <td>445</td>
+                                            <td>TCP</td>
+                                            <td>SMB</td>
+                                            <td>File sharing, lateral movement</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3389</td>
+                                            <td>TCP</td>
+                                            <td>RDP</td>
+                                            <td>Remote desktop, brute force attacks</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="example-box">
+                                <h4><i class="fas fa-terminal text-success"></i> Scan Common Ports</h4>
+                                <pre><code class="language-bash"># Scan top 1000 ports
+nmap -T4 -A -v target.com
+
+# Scan specific ports
+nmap -p 21,22,23,25,53,80,443,445,3389 target.com
+
+# Quick scan for open ports
+nmap -T4 -F target.com</code></pre>
+                            </div>
+                        </section>
+
+                        <!-- Practice Exercises -->
+                        <section id="exercises" class="tutorial-section">
+                            <h2>Practice Exercises</h2>
+                            <p>Test your knowledge with these hands-on exercises:</p>
+
+                            <div class="exercise-box">
+                                <h4><i class="fas fa-tasks text-primary"></i> Exercise 1: Network Discovery</h4>
+                                <p><strong>Task:</strong> Discover devices on your local network</p>
+                                <pre><code class="language-bash"># Find your network range
+ipconfig
+# or
+ip route
+
+# Scan your local network (example: 192.168.1.0/24)
+nmap -sn 192.168.1.0/24</code></pre>
+                                <p><strong>Expected Result:</strong> List of active devices with IP addresses</p>
+                            </div>
+
+                            <div class="exercise-box">
+                                <h4><i class="fas fa-tasks text-primary"></i> Exercise 2: Port Scanning</h4>
+                                <p><strong>Task:</strong> Scan a target for open ports</p>
+                                <pre><code class="language-bash"># Basic port scan
+nmap scanme.nmap.org
+
+# Detailed scan with service detection
+nmap -sV -A scanme.nmap.org</code></pre>
+                                <p><strong>Expected Result:</strong> List of open ports and running services</p>
+                            </div>
+
+                            <div class="exercise-box">
+                                <h4><i class="fas fa-tasks text-primary"></i> Exercise 3: Packet Analysis</h4>
+                                <p><strong>Task:</strong> Capture and analyze network traffic</p>
+                                <ol>
+                                    <li>Download and install Wireshark</li>
+                                    <li>Start capturing on your network interface</li>
+                                    <li>Visit a website (http://neverssl.com)</li>
+                                    <li>Stop capture and analyze HTTP packets</li>
+                                </ol>
+                                <p><strong>Look for:</strong> HTTP GET requests, response codes, headers</p>
+                            </div>
+                        </section>
+
+                        <!-- Navigation -->
+                        <div class="tutorial-navigation">
+                            <div class="nav-buttons">
+                                <a href="index.html" class="btn btn-outline-primary">
+                                    <i class="fas fa-home me-2"></i>Back to Home
+                                </a>
+                                <a href="python-tutorial.html" class="btn btn-primary">
+                                    Next: Python Tutorial<i class="fas fa-arrow-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5><i class="fas fa-dragon me-2"></i>USA Hunter</h5>
+                        <p>Professional ethical hacking education platform dedicated to building cybersecurity expertise.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5>Contact Info</h5>
+                        <div class="contact-item">
+                            <i class="fas fa-user"></i>
+                            <span>Abid Mehmood</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>abidbusiness@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+92 302 9382306</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5>Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Prism.js for syntax highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kali Linux Tools - USA Hunter</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-dragon me-2"></i>USA Hunter
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="networking.html">Networking Fundamentals</a></li>
+                            <li><a class="dropdown-item" href="python-networking.html">Python for Networking</a></li>
+                            <li><a class="dropdown-item active" href="kali-tools.html">Kali Linux Tools</a></li>
+                            <li><a class="dropdown-item" href="penetration-testing.html">Penetration Testing</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Course Hero Section -->
+    <section class="course-hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1629654297299-c8506221ca97?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center" style="min-height: 60vh; padding-top: 100px;">
+                <div class="col-lg-8">
+                    <div class="course-hero-content">
+                        <div class="course-badge">
+                            <i class="fab fa-linux me-2"></i>Advanced Level
+                        </div>
+                        <h1 class="course-title">Kali Linux Tools Mastery</h1>
+                        <p class="course-description">
+                            Master the most powerful penetration testing tools in Kali Linux. From reconnaissance to exploitation, 
+                            learn to use professional-grade security tools like a cybersecurity expert.
+                        </p>
+                        <div class="course-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-clock"></i>
+                                <span>50 Hours</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-video"></i>
+                                <span>35 Lessons</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Certificate</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-users"></i>
+                                <span>2,100+ Students</span>
+                            </div>
+                        </div>
+                        <div class="course-buttons">
+                            <a href="#curriculum" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-play me-2"></i>Start Learning
+                            </a>
+                            <a href="#overview" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-info-circle me-2"></i>Course Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Overview -->
+    <section id="overview" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="course-content">
+                        <h2 class="section-title">Course Overview</h2>
+                        <p class="lead">
+                            Dive deep into Kali Linux's extensive toolkit for penetration testing and ethical hacking. 
+                            This comprehensive course covers over 50 essential tools used by cybersecurity professionals worldwide.
+                        </p>
+                        
+                        <h3>What You'll Learn</h3>
+                        <div class="learning-objectives">
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Kali Linux installation and configuration</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Information gathering and reconnaissance tools</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Vulnerability scanning and assessment</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Exploitation frameworks and techniques</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Post-exploitation and privilege escalation</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check-circle text-primary"></i>
+                                <span>Reporting and documentation best practices</span>
+                            </div>
+                        </div>
+
+                        <h3>Prerequisites</h3>
+                        <p>
+                            Basic Linux command line knowledge and completion of our Networking Fundamentals course is recommended.
+                        </p>
+
+                        <h3>Lab Environment</h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="lab-item">
+                                    <i class="fas fa-desktop text-primary"></i>
+                                    <div>
+                                        <h5>Virtual Machines</h5>
+                                        <p>Practice in safe, isolated lab environments</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="lab-item">
+                                    <i class="fas fa-target text-primary"></i>
+                                    <div>
+                                        <h5>Target Systems</h5>
+                                        <p>Real-world vulnerable systems for testing</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="course-sidebar">
+                        <div class="terminal-preview">
+                            <h5><i class="fas fa-terminal me-2"></i>Kali Terminal Preview</h5>
+                            <div class="terminal-window">
+                                <div class="terminal-header">
+                                    <span class="terminal-button red"></span>
+                                    <span class="terminal-button yellow"></span>
+                                    <span class="terminal-button green"></span>
+                                </div>
+                                <div class="terminal-body">
+                                    <div class="terminal-line">
+                                        <span class="prompt">root@kali:~#</span>
+                                        <span class="command">nmap -sS -O target.com</span>
+                                    </div>
+                                    <div class="terminal-line">
+                                        <span class="output">Starting Nmap scan...</span>
+                                    </div>
+                                    <div class="terminal-line">
+                                        <span class="prompt">root@kali:~#</span>
+                                        <span class="command">metasploit</span>
+                                    </div>
+                                    <div class="terminal-line">
+                                        <span class="output">msf6 > use exploit/multi/handler</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="instructor-card">
+                            <div class="instructor-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Instructor">
+                            </div>
+                            <div class="instructor-info">
+                                <h4>Abid Mehmood</h4>
+                                <p>Penetration Testing Expert</p>
+                                <div class="instructor-contact">
+                                    <a href="mailto:abidbusiness@gmail.com"><i class="fas fa-envelope"></i></a>
+                                    <a href="tel:+923029382306"><i class="fas fa-phone"></i></a>
+                                    <a href="https://wa.me/923029382306"><i class="fab fa-whatsapp"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Categories -->
+    <section class="section-padding bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="section-title text-white">Tool Categories</h2>
+                    <p class="section-subtitle text-light">Comprehensive coverage of all penetration testing phases</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="tool-category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h4>Information Gathering</h4>
+                        <p>Reconnaissance and OSINT tools for target discovery</p>
+                        <ul class="tool-list">
+                            <li>Nmap - Network Discovery</li>
+                            <li>Recon-ng - Web Reconnaissance</li>
+                            <li>theHarvester - Email Gathering</li>
+                            <li>Maltego - Link Analysis</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="tool-category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-bug"></i>
+                        </div>
+                        <h4>Vulnerability Assessment</h4>
+                        <p>Identify and assess security weaknesses</p>
+                        <ul class="tool-list">
+                            <li>Nessus - Vulnerability Scanner</li>
+                            <li>OpenVAS - Open Source Scanner</li>
+                            <li>Nikto - Web Server Scanner</li>
+                            <li>SQLmap - SQL Injection Tool</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="tool-category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-crosshairs"></i>
+                        </div>
+                        <h4>Exploitation</h4>
+                        <p>Frameworks and tools for system compromise</p>
+                        <ul class="tool-list">
+                            <li>Metasploit - Exploitation Framework</li>
+                            <li>Burp Suite - Web Application Testing</li>
+                            <li>John the Ripper - Password Cracking</li>
+                            <li>Hydra - Brute Force Attacks</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="tool-category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h4>Wireless Attacks</h4>
+                        <p>WiFi and wireless network security testing</p>
+                        <ul class="tool-list">
+                            <li>Aircrack-ng - WiFi Security</li>
+                            <li>Kismet - Wireless Detector</li>
+                            <li>Wifite - Automated WiFi Attacks</li>
+                            <li>Reaver - WPS Attacks</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="tool-category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <h4>Social Engineering</h4>
+                        <p>Human factor exploitation techniques</p>
+                        <ul class="tool-list">
+                            <li>SET - Social Engineering Toolkit</li>
+                            <li>BeEF - Browser Exploitation</li>
+                            <li>Gophish - Phishing Framework</li>
+                            <li>King Phisher - Phishing Campaign</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="tool-category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Post Exploitation</h4>
+                        <p>Maintaining access and privilege escalation</p>
+                        <ul class="tool-list">
+                            <li>Empire - PowerShell Framework</li>
+                            <li>Cobalt Strike - Red Team Tool</li>
+                            <li>Mimikatz - Credential Extraction</li>
+                            <li>LinEnum - Linux Enumeration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Curriculum -->
+    <section id="curriculum" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="section-title text-center mb-5">Course Curriculum</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="curriculum-accordion">
+                        <!-- Module 1 -->
+                        <div class="curriculum-module">
+                            <div class="module-header" data-bs-toggle="collapse" data-bs-target="#module1">
+                                <div class="module-info">
+                                    <h4><i class="fab fa-linux me-2"></i>Module 1: Kali Linux Fundamentals</h4>
+                                    <span class="module-duration">8 lessons • 4 hours</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="collapse" id="module1">
+                                <div class="module-content">
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Installing Kali Linux</span>
+                                        <span class="lesson-duration">30 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Command Line Mastery</span>
+                                        <span class="lesson-duration">45 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-laptop-code text-success"></i>
+                                        <span>Lab: System Configuration</span>
+                                        <span class="lesson-duration">60 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Module 2 -->
+                        <div class="curriculum-module">
+                            <div class="module-header" data-bs-toggle="collapse" data-bs-target="#module2">
+                                <div class="module-info">
+                                    <h4><i class="fas fa-search me-2"></i>Module 2: Information Gathering</h4>
+                                    <span class="module-duration">12 lessons • 6 hours</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="collapse" id="module2">
+                                <div class="module-content">
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Nmap Network Discovery</span>
+                                        <span class="lesson-duration">40 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>OSINT with theHarvester</span>
+                                        <span class="lesson-duration">35 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-laptop-code text-success"></i>
+                                        <span>Project: Target Reconnaissance</span>
+                                        <span class="lesson-duration">120 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Module 3 -->
+                        <div class="curriculum-module">
+                            <div class="module-header" data-bs-toggle="collapse" data-bs-target="#module3">
+                                <div class="module-info">
+                                    <h4><i class="fas fa-crosshairs me-2"></i>Module 3: Exploitation Frameworks</h4>
+                                    <span class="module-duration">15 lessons • 8 hours</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="collapse" id="module3">
+                                <div class="module-content">
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Metasploit Framework Basics</span>
+                                        <span class="lesson-duration">50 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-video text-primary"></i>
+                                        <span>Payload Generation and Delivery</span>
+                                        <span class="lesson-duration">45 min</span>
+                                    </div>
+                                    <div class="lesson-item">
+                                        <i class="fas fa-laptop-code text-success"></i>
+                                        <span>Capstone: Full Penetration Test</span>
+                                        <span class="lesson-duration">180 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5><i class="fas fa-dragon me-2"></i>USA Hunter</h5>
+                        <p>Professional ethical hacking education platform dedicated to building cybersecurity expertise.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5>Contact Info</h5>
+                        <div class="contact-item">
+                            <i class="fas fa-user"></i>
+                            <span>Abid Mehmood</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>abidbusiness@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+92 302 9382306</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 302 9382306</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-content">
+                        <h5>Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="courses.html">All Courses</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <p>&copy; 2024 USA Hunter. All rights reserved. | Designed by Abid Mehmood</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
